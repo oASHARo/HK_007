@@ -1,0 +1,26 @@
+{
+  "receipts": [
+    {
+      "date": "2026-01-14",
+      "total": 0.0,
+      "merchant": "CASH RECEIPT",
+      "items": [],
+      "category": "Other",
+      "raw_text": "CASH RECEIPT\nDolor\nTotal\nTHANK YOU",
+      "image_path": "uploads\\20260114_140903_paper-cash-sell-receipt-vector.jpg",
+      "id": 1,
+      "uploaded_at": "2026-01-14 14:09:12"
+    },
+    {
+      "date": "2026-01-14",
+      "total": 27.35,
+      "merchant": "Gneen",
+      "items": [],
+      "category": "Other",
+      "raw_text": "Gneen\nSupenmanket\n2 APPLE\n3\nBANANA\nG0\n2\nORANGE\n.20\nPEAR\n0.75\nGRAPES\n3.00\nSTRAWBERRY\n2.50\nBLUEBERRY\n2.00\nKIWI\n1.80\nWATERMELON\n4.50\nLEMON\n0.60\nRASPBERRY\n3.00\nMILK\n1.50\nCHEESE\n2.80\nYOGURT\n1.20\nTOTAL\n27.35\nCASH\n30.00\nCHANGE\n2.65\n123456\n789012",
+      "image_path": "uploads\\20260114_141107_cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI1LTA1L3NyLWltYWdlLTE1MDUyMDI1LWF1LXMtMTM3XzIucG5n.png.jpeg",
+      "id": 2,
+      "uploaded_at": "2026-01-14 14:11:21"
+    }
+  ]
+}
